@@ -1,6 +1,3 @@
-Table of contents:
-* [test](#test)
-
 ## filter(p, xs)
 
 `p` :: boolean Function  
@@ -119,4 +116,104 @@ Example:
 
 ```javascript
 tlc.zip([1, 2, 3], [4, 5, 6]); // [[1, 4], [2, 5], [3, 6]]
+```
+
+
+## zipWith(f, xs, ys)
+
+`f` :: Function  
+`xs` :: Array  
+`ys` :: Array  
+`return` :: Array
+
+Like `tlc.zip` except that you can specify a custom function `f` to combine the elements.
+
+Example:
+
+```javascript
+tlc.zipWith(tlc.op['+'], [1, 2, 3], [4, 5, 6]); // [5, 7, 9]
+```
+
+
+## sort(xs)
+
+`xs` :: Array  
+`return` :: Array
+
+Sorts `xs`.
+
+
+## sortBy(compare, xs)
+
+`compare` :: comparison Function  
+`xs` :: Array  
+`return` :: Array
+
+Like `tlc.sort` except allows you to specify a custom comparison function.
+
+
+## flatten(xss)
+
+`xss` :: 2-dimensional Array  
+`return` :: Array
+
+Flattens a 2-dimensional array into a 1-dimensional array.
+
+Example:
+
+```javascript
+tlc.flatten([[1, 2], [3, 4]]); // [1, 2, 3, 4]
+```
+
+
+## some(p, xs)
+
+`p` :: boolean Function  
+`xs` :: Array  
+`return` :: Boolean
+
+Returns `true` if there is at least one element in `xs` for which `p` returns `true`. Otherwise returns `false`.
+
+
+## every(p, xs)
+
+`p` :: boolean Function  
+`xs` :: Array  
+`return` :: Boolean
+
+Returns `true` if `p` returns `true` for every element in `xs`. Otherwise returns `false`.
+
+
+## contains(item, xs)
+
+`item` :: Object  
+`xs` :: Array  
+`return` :: Boolean
+
+Returns `true` if `xs` contains `item`. Otherwise returns `false`.
+
+
+
+## range(start, stop, [step])
+
+`start` :: Integer  
+`stop` :: Integer  
+`step` :: Integer  
+`return` :: Array
+
+Returns an array of integers starting at `start` and increasing by `step` until `stop` is reached. The `step` argument defaults to `1`.
+
+
+## intersperse(sep, xs)
+
+`sep` :: Object  
+`xs` :: Array  
+`return` :: Array
+
+Returns an array with `sep` in between each of the elements of `xs`.
+
+Example:
+
+```javascript
+tlc.intersperse(0, [1, 2, 3]); // [1, 0, 2, 0, 3]
 ```
