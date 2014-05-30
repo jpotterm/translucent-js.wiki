@@ -171,3 +171,64 @@ Like `tlc.compose` but in the opposite order. `tlc.pipeline(f1, f2, f3)(x)` is e
 ##### Description
 
 Reverses the order of `f`'s arguments.
+
+
+## memoize(f)
+
+##### Types
+
+`f` :: Function  
+`return` :: Function
+
+##### Description
+
+Returns a new function that behaves exactly like `f` except that its arguments are cached. So if the memoized function is called repeatedly with the same arguments `f` will only be called the first time. Every time after that, the cached value will be returned.
+
+Argument equality is determined by the hashing function which is `JSON.stringify`.
+
+
+## memoizeBy(hasher, f)
+
+##### Types
+
+`hasher` :: hash Function  
+`f` :: Function  
+`return` :: Function
+
+##### Description
+
+Like `tlc.memoize` but lets you specify a custom hashing function instead of `JSON.stringify`.
+
+
+## not(x)
+
+##### Types
+
+`x` :: Boolean  
+`return` :: Boolean
+
+##### Description
+
+Returns the logical negation of `x`.
+
+
+## Operators
+
+The following operators are functions that can be accessed on the `tlc.op` object. For example: `tlc.op["+"](1, 2)`.
+
+* +
+* -
+* *
+* /
+* ===
+* <
+* <=
+* >
+* >=
+* []
+
+This is useful because JavaScript operators are not first class. For example, this allows you do to:
+
+```javascript
+tlc.reduce(tlc.op["+"], 0, [1, 2, 3]); // 6
+```
