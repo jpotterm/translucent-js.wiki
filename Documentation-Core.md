@@ -95,3 +95,79 @@ function plus(x, y) {
 var plus1 = tlc.partial(plus, 1);
 plus1(2); // 3
 ```
+
+
+## reverse(xs)
+
+##### Types
+
+`xs` :: Array  
+`return` :: Array
+
+##### Description
+
+Reverses `xs`.
+
+
+## reduce(f, accumulator, xs)
+
+##### Types
+
+`f` :: binary Function  
+`accumulator` :: Any  
+`xs` :: Array  
+`return` :: Any
+
+##### Description
+
+Reduce `xs` from left to right using the binary function `f` and the starting value of `accumulator`. `tlc.reduce(f, z, [x1, x2, x3])` is equivalent to `f(f(f(z, x1), x2), x3)`.
+
+
+## reduceRight(f, accumulator, xs)
+
+##### Types
+
+`f` :: binary Function  
+`accumulator` :: Any  
+`xs` :: Array  
+`return` :: Any
+
+##### Description
+
+Like `tlc.reduce` but goes from right to left. `tlc.reduceRight(f, z, [x1, x2, x3])` is equivalent to `f(x1, f(x2, f(x3, z)))`.
+
+
+## compose(...fs)
+
+##### Types
+
+`...fs` :: Functions  
+`return` :: Function
+
+##### Description
+
+Compose `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
+
+
+## pipeline(...fs)
+
+##### Types
+
+`...fs` :: Functions  
+`return` :: Function
+
+##### Description
+
+Like `tlc.compose` but in the opposite order. `tlc.pipeline(f1, f2, f3)(x)` is equivalent to `f3(f2(f1(x)))`.
+
+
+## flip(f)
+
+##### Types
+
+`f` :: binary Function  
+`return` :: binary Function
+
+##### Description
+
+Reverses the order of `f`'s arguments.
