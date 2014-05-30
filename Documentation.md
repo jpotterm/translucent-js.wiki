@@ -1,5 +1,3 @@
-# Documentation
-
 Translucent is split into the following modules:
 * core
 * [array](Documentation Array)
