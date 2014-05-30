@@ -1,5 +1,5 @@
 Translucent is split into the following modules:
-* core
+* [core](Documentation Core)
 * [array](Documentation Array)
 * set
 * maybe
