@@ -1,3 +1,1 @@
-Welcome to the translucent-js wiki!
-
-See the documentation.
+The wiki is currently only used to house the [documentation](Documentation).
