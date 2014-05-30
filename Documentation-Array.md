@@ -196,7 +196,7 @@ Returns `true` if `xs` contains `item`. Otherwise returns `false`.
 
 `start` :: Integer  
 `stop` :: Integer  
-`step` :: Integer  
+`step` :: Integer (optional)  
 `return` :: Array
 
 Returns an array of integers starting at `start` and increasing by `step` until `stop` is reached. The `step` argument defaults to `1`.
