@@ -16,8 +16,6 @@ Return an Array of all `xs` for which `p` returns `true`.
 Return the first element of `xs` for which `p` returns `true`. Otherwise return `undefined`.
 
 
-## test
-
 ## findIndex(p, xs)
 
 `p` :: boolean Function  
