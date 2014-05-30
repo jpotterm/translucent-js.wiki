@@ -1,6 +1,3 @@
-# Array
-
-
 ## filter(p, xs)
 
 `p` :: boolean Function  
