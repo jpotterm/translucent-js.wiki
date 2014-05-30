@@ -1,7 +1,7 @@
 Translucent is split into the following modules:
 * [core](Documentation Core)
 * [array](Documentation Array)
-* set
+* [set](Documentation Set)
 * maybe
 * monad
 * monoid
