@@ -1,5 +1,3 @@
-## Operators
-
 The following operators are functions that can be accessed on the `tlc.op` object. For example: `tlc.op["+"](1, 2)`.
 
 * +
