@@ -1,9 +1,11 @@
-Translucent is split into the following modules:
-* [core](Documentation Core)
-* [array](Documentation Array)
-* [set](Documentation Set)
-* maybe
-* monad
-* monoid
-* applicative
-* contravariant
+## API
+
+### Object
+
+* [extend(x, y)](Documentation Object#extendx-y)
+
+### Array
+
+* [toArray(xs)](Documentation Array#toarrayxs)
+* [cloneArray(xs)](Documentation Array#clonearrayxs)
+* [concat(xs, ys)](Documentation Array#concatxs-ys)
