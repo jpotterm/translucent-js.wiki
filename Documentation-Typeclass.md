@@ -45,6 +45,19 @@ Translucent defines the following typeclasses (shown with the functions that mus
     * mconcat(xs)
 
 
+## Defining Your Own Typeclass
+
+It's easy to define your own typeclass. Just define a functions for that typeclass that use `tlc.callInstance`. For example, Translucent's Functor typeclass is implemented like:
+
+```javascript
+function map(f, functor) {
+    return tlc.callInstance(functor.constructor, "map", arguments);
+}
+```
+
+A typeclass function usually just calls whichever function is registered for a type.
+
+
 ## addInstance(type, implementation)
 
 ##### Types
