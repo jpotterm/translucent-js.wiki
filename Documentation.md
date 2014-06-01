@@ -34,8 +34,34 @@
 * [range(start, stop, [step])](API Array#rangestart-stop-step)
 * [intersperse(sep, xs)](API Array#interspersesep-xs)
 
+#### Set
+
+* [unique(xs)](API Array#uniquexs)
+* [uniqueBy(eq, xs)](API Array#uniquebyeq-xs)
+* [union(xs, ys)](API Array#unionxs-ys)
+* [unionBy(eq, xs, ys)](API Array#unionbyeq-xs-ys)
+* [intersect(xs, ys)](API Array#intersectxs-ys)
+* [intersectBy(eq, xs, ys)](API Array#intersectbyeq-xs-ys)
+
+#### Function
+
+* [partial(f, ...args)](API Array#partialf-args)
+* [curry(f, [arity])](API Array#curryf-arity)
+* [flip(f)](API Array#flipf)
+* [apply(f, args)](API Array#applyf-args)
+* [compose(...fs)](API Array#composefs)
+* [pipeline(...fs)](API Array#pipelinefs)
+* [memoize(f)](API Array#memoizef)
+* [memoizeBy(hasher, f)](API Array#memoizebyhasher-f)
+
+#### Typeclass
+
+* [addInstance(type, implementation)](API Array#addinstancetype-implementation)
+* [getInstance(type)](API Array#getinstancetype)
+* [callInstance(type, fname, args)](API Array#callinstancetype-fname-args)
+
 
 ## Guides
 
-* [Operators](Documentation Operator)
-* [Typeclasses](Documentation Typeclass)
+* [Operators](Guide Operators)
+* [Typeclasses](Guide Typeclasses)
