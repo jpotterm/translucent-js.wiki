@@ -232,3 +232,56 @@ This is useful because JavaScript operators are not first class. For example, th
 ```javascript
 tlc.reduce(tlc.op["+"], 0, [1, 2, 3]); // 6
 ```
+
+
+## extend(x, y)
+
+##### Types
+
+`x` :: Object  
+`y` :: Object  
+`return` :: Object
+
+##### Description
+
+Returns an object that has all the keys/values of both `x` and `y`. If `x` and `y` have the same key then it will use `y`'s value.
+
+
+
+## addInstance(type, implementation)
+
+##### Types
+
+`type` :: Type  
+`implementation` :: Object  
+`return` :: Undefined
+
+##### Description
+
+Add an instance of a type class. `implementation` is an object with whose values are functions.
+
+
+## getInstance(type)
+
+##### Types
+
+`type` :: Type  
+`return` :: Function
+
+##### Description
+
+Return the implementation associated with `type`.
+
+
+## callInstance(type, fname, args)
+
+##### Types
+
+`type` :: Type  
+`fname` :: String  
+`args` :: Array  
+`return` :: Any
+
+##### Description
+
+Calls the function with name `fname` from the implementation associated with `type`.
