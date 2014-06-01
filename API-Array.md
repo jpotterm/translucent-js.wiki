@@ -47,26 +47,26 @@ Returns an array containing all the elements of `xs` and then all the elements o
 Reverses `xs`.
 
 
-## reduce(f, accumulator, xs)
+## reduce(f, initVal, xs)
 
 ##### Types
 
 `f` :: binary Function  
-`accumulator` :: Any  
+`initVal` :: Any  
 `xs` :: Array  
 `return` :: Any
 
 ##### Description
 
-Reduce `xs` from left to right using the binary function `f` and the starting value of `accumulator`. `tlc.reduce(f, z, [x1, x2, x3])` is equivalent to `f(f(f(z, x1), x2), x3)`.
+Reduce `xs` from left to right using the binary function `f` and the starting value of `initVal`. `tlc.reduce(f, z, [x1, x2, x3])` is equivalent to `f(f(f(z, x1), x2), x3)`.
 
 
-## reduceRight(f, accumulator, xs)
+## reduceRight(f, initVal, xs)
 
 ##### Types
 
 `f` :: binary Function  
-`accumulator` :: Any  
+`initVal` :: Any  
 `xs` :: Array  
 `return` :: Any
 
