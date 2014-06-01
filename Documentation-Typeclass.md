@@ -1,3 +1,50 @@
+## Adding an Instance of a Typeclass
+
+A good example of making a type an instance of a typeclass is the Maybe type built in to Translucent. It is defined as:
+
+```javascript
+function Maybe(isNull, value) {
+    this.isNull = isNull;
+    this.value = value;
+};
+```
+
+Then if you wanted to make `Maybe` an instance of the Functor typeclass, you would define a map function for it:
+
+```javascript
+function maybeMap(f, maybe) {
+    return maybe.isNull ? maybe : new Maybe(false, f(maybe.value));
+}
+```
+
+And then you would register it with Translucent:
+
+```javascript
+tlc.addInstance(Maybe, {map: maybeMap});
+```
+
+
+## List of Typeclasses
+
+Translucent defines the following typeclasses (shown with the functions that must be defined in order to implement them):
+
+* Applicative
+    * pure(type, value)
+    * ap(maybeF, maybeX)
+* Contravariant
+    * contramap(f, contravariant)
+* Functor
+    * map(f, functor)
+* Monad
+    * unit(type, value)
+    * bind(monad)
+    * liftM(f, ...monads)
+* Monoid
+    * mempty(type)
+    * mappend(x, y)
+    * mconcat(xs)
+
+
 ## addInstance(type, implementation)
 
 ##### Types
