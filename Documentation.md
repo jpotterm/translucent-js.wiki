@@ -1,10 +1,10 @@
 ## API
 
-### Object
+#### Object
 
 * [extend(x, y)](Documentation Object#extendx-y)
 
-### Array
+#### Array
 
 * [toArray(xs)](Documentation Array#toarrayxs)
 * [cloneArray(xs)](Documentation Array#clonearrayxs)
