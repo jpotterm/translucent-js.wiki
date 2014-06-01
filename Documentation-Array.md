@@ -1,3 +1,80 @@
+## toArray(xs)
+
+##### Types
+
+`xs` :: Array-like  
+`return` :: Array
+
+##### Description
+
+Convert an array-like object to a native JavaScript array.
+
+
+## cloneArray(xs)
+
+##### Types
+
+`xs` :: Array  
+`return` :: Array
+
+##### Description
+
+Make a copy of `xs`.
+
+
+## concat(xs, ys)
+
+##### Types
+
+`xs` :: Array  
+`ys` :: Array  
+`return` :: Array
+
+##### Description
+
+Returns an array containing all the elements of `xs` and then all the elements of `ys`.
+
+
+## reverse(xs)
+
+##### Types
+
+`xs` :: Array  
+`return` :: Array
+
+##### Description
+
+Reverses `xs`.
+
+
+## reduce(f, accumulator, xs)
+
+##### Types
+
+`f` :: binary Function  
+`accumulator` :: Any  
+`xs` :: Array  
+`return` :: Any
+
+##### Description
+
+Reduce `xs` from left to right using the binary function `f` and the starting value of `accumulator`. `tlc.reduce(f, z, [x1, x2, x3])` is equivalent to `f(f(f(z, x1), x2), x3)`.
+
+
+## reduceRight(f, accumulator, xs)
+
+##### Types
+
+`f` :: binary Function  
+`accumulator` :: Any  
+`xs` :: Array  
+`return` :: Any
+
+##### Description
+
+Like `tlc.reduce` but goes from right to left. `tlc.reduceRight(f, z, [x1, x2, x3])` is equivalent to `f(x1, f(x2, f(x3, z)))`.
+
+
 ## filter(p, xs)
 
 `p` :: boolean Function  
