@@ -13,5 +13,5 @@
 
 ## Guides
 
-[Operators](Documentation Operator)
-[Typeclasses](Documentation Typeclass)
+* [Operators](Documentation Operator)
+* [Typeclasses](Documentation Typeclass)
