@@ -36,29 +36,29 @@
 
 #### Set
 
-* [unique(xs)](API Array#uniquexs)
-* [uniqueBy(eq, xs)](API Array#uniquebyeq-xs)
-* [union(xs, ys)](API Array#unionxs-ys)
-* [unionBy(eq, xs, ys)](API Array#unionbyeq-xs-ys)
-* [intersect(xs, ys)](API Array#intersectxs-ys)
-* [intersectBy(eq, xs, ys)](API Array#intersectbyeq-xs-ys)
+* [unique(xs)](API Set#uniquexs)
+* [uniqueBy(eq, xs)](API Set#uniquebyeq-xs)
+* [union(xs, ys)](API Set#unionxs-ys)
+* [unionBy(eq, xs, ys)](API Set#unionbyeq-xs-ys)
+* [intersect(xs, ys)](API Set#intersectxs-ys)
+* [intersectBy(eq, xs, ys)](API Set#intersectbyeq-xs-ys)
 
 #### Function
 
-* [partial(f, ...args)](API Array#partialf-args)
-* [curry(f, [arity])](API Array#curryf-arity)
-* [flip(f)](API Array#flipf)
-* [apply(f, args)](API Array#applyf-args)
-* [compose(...fs)](API Array#composefs)
-* [pipeline(...fs)](API Array#pipelinefs)
-* [memoize(f)](API Array#memoizef)
-* [memoizeBy(hasher, f)](API Array#memoizebyhasher-f)
+* [partial(f, ...args)](API Function#partialf-args)
+* [curry(f, [arity])](API Function#curryf-arity)
+* [flip(f)](API Function#flipf)
+* [apply(f, args)](API Function#applyf-args)
+* [compose(...fs)](API Function#composefs)
+* [pipeline(...fs)](API Function#pipelinefs)
+* [memoize(f)](API Function#memoizef)
+* [memoizeBy(hasher, f)](API Function#memoizebyhasher-f)
 
 #### Typeclass
 
-* [addInstance(type, implementation)](API Array#addinstancetype-implementation)
-* [getInstance(type)](API Array#getinstancetype)
-* [callInstance(type, fname, args)](API Array#callinstancetype-fname-args)
+* [addInstance(type, implementation)](API Typeclass#addinstancetype-implementation)
+* [getInstance(type)](API Typeclass#getinstancetype)
+* [callInstance(type, fname, args)](API Typeclass#callinstancetype-fname-args)
 
 
 ## Guides
