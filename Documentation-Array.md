@@ -1,4 +1,4 @@
-## to_Array(xs)
+## toArray(xs)
 
 ##### Types
 
