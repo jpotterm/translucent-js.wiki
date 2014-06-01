@@ -1,4 +1,3 @@
-
 ## partial(f, ...args)
 
 ##### Types
