@@ -9,7 +9,6 @@ The following operators are functions that can be accessed on the `tlc.op` objec
 * <=
 * >
 * >=
-* []
 
 For logical negation we use `tlc.not` instead of `tlc.op["!"]` because it's shorter and more readable.
 
