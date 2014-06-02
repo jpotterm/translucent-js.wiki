@@ -6,6 +6,7 @@ Partial application (currying):
 var plus1 = tlc.op['+'](1);
 ```
 
+
 ## Mapping
 
 Mapping over arrays:
@@ -14,6 +15,7 @@ Mapping over arrays:
 var a = [1, 2, 3, 4];
 tlc.map(plus1, a); // [2, 3, 4, 5]
 ```
+
 
 ## Typeclasses
 
@@ -38,4 +40,25 @@ tlc.addInstance(Tree, {map: treeMap});
 
 var tree = new Tree(1, new Tree(2), new Tree(3));
 tlc.map(plus1, tree); // Tree 2 (Tree 3) (Tree 4)
+```
+
+
+## DOM Elements
+
+Say you have an array of DOM elements, `xs`. If you want to get their offset widths you can do the following.
+
+```javascript
+tlc.map(tlc.prop("offsetWidth"), xs); // [132, 493, ...]
+```
+
+If you want to sort them from thinnest to widest:
+
+```javascript
+tlc.sortBy(tlc.prop("offsetWidth"), xs);
+```
+
+If you want to get only elements that have children:
+
+```javascript
+tlc.filter(tlc.propCall("hasChildNodes", []), xs);
 ```
