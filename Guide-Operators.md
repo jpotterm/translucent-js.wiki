@@ -13,7 +13,7 @@ The following operators are functions that can be accessed on the `tlc.op` objec
 
 For logical negation we use `tlc.not` instead of `tlc.op["!"]` because it's shorter and more readable.
 
-Defining these operator functions is useful because JavaScript operators are not first class. For example, this allows you do to:
+Defining these operator functions is useful because JavaScript operators are not first class. For example, this allows you to do:
 
 ```javascript
 tlc.reduce(tlc.op["+"], 0, [1, 2, 3]); // 6
