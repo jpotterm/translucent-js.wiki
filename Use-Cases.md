@@ -62,3 +62,11 @@ If you want to get only elements that have children:
 ```javascript
 tlc.filter(tlc.propCall("hasChildNodes", []), xs);
 ```
+
+## Event Listeners
+
+Say you have an array of DOM elements, `xs`. If you want to attach an event listener called `clickHandler` to all of them you could do the following.
+
+```javascript
+tlc.map(tlc.propCall("addEventListener", ["click", clickHandler]), xs);
+```
