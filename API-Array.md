@@ -152,6 +152,10 @@ Like `group` but lets you specify an equality function.
 `xs` :: Array  
 `return` :: Number
 
+##### Assertions
+
+`xs` is not empty.
+
 ##### Description
 
 Returns the minimum element of `xs`.
@@ -163,6 +167,10 @@ Returns the minimum element of `xs`.
 
 `xs` :: Array  
 `return` :: Number
+
+##### Assertions
+
+`xs` is not empty.
 
 ##### Description
 
