@@ -60,7 +60,7 @@
 
 * [addInstance(type, implementation)](API Typeclass#addinstancetype-implementation)
 * [getInstance(type)](API Typeclass#getinstancetype)
-* [callInstance(type, fname, args)](API Typeclass#callinstancetype-fname-args)
+* [callInstance(type, functionName, args)](API Typeclass#callinstancetype-functionname-args)
 
 
 ## Guides
