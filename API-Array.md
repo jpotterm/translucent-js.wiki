@@ -94,7 +94,7 @@ Return an Array of all `xs` for which `p` returns `true`.
 
 `p` :: boolean Function  
 `xs` :: Array  
-`return` :: Object
+`return` :: Any
 
 ##### Description
 
@@ -335,7 +335,7 @@ Returns `true` if `p` returns `true` for every element in `xs`. Otherwise return
 
 ##### Types
 
-`item` :: Object  
+`item` :: Any  
 `xs` :: Array  
 `return` :: Boolean
 
@@ -363,7 +363,7 @@ Returns an array of integers starting at `start` and increasing by `step` until 
 
 ##### Types
 
-`sep` :: Object  
+`sep` :: Any  
 `xs` :: Array  
 `return` :: Array
 
