@@ -25,11 +25,10 @@ Accesses the specified property of the object. `tlc.prop(propertyName, obj)` is 
 
 ##### Example
 
-To get an array of the offset widths of all paragraph elements on the page you can do the following.
+If you have an array of DOM elements, `xs`, and you want to get their offset widths you can do the following.
 
 ```javascript
-var ps = document.getElementsByTagName('p');
-tlc.map(tlc.prop("offsetWidth"), ps); // [132, 493, ...]
+tlc.map(tlc.prop("offsetWidth"), xs); // [132, 493, ...]
 ```
 
 ## propCall(propertyName, args, obj)
@@ -47,10 +46,8 @@ Calls the specified property of the object. `tlc.propCall(propertyName, [arg1, a
 
 ##### Example
 
-To get the string representation of all elements on the page that have the class "test" you can do the following.
+If you have an array of DOM elements, `xs`, and you want to get only the ones that have children, you can do the following.
 
 ```javascript
-var tests = document.getElementsByClassName('test');
-tlc.map(tlc.propCall("toString", []), tests); // ["[object HTMLParagraphElement]", "[object HTMLDivElement]", ...]
+tlc.filter(tlc.propCall("hasChildNodes", []), xs);
 ```
-
