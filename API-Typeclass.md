@@ -23,15 +23,15 @@ Add an instance of a type class. `implementation` is an object with whose values
 Return the implementation associated with `type`.
 
 
-## callInstance(type, fname, args)
+## callInstance(type, functionName, args)
 
 ##### Types
 
 `type` :: Type  
-`fname` :: String  
+`functionName` :: String  
 `args` :: Array  
 `return` :: Any
 
 ##### Description
 
-Calls the function with name `fname` from the implementation associated with `type`.
+Calls the function with name `functionName` from the implementation associated with `type`.
