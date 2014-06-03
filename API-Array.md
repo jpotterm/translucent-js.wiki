@@ -313,6 +313,30 @@ tlc.flatten([[1, 2], [3, 4]]); // [1, 2, 3, 4]
 ```
 
 
+## and(xs)
+
+##### Types
+
+`xs` :: Array of Booleans  
+`return` :: Boolean
+
+##### Description
+
+Returns `true` if all booleans in `xs` are `true`. Otherwise returns `false`.
+
+
+## or(xs)
+
+##### Types
+
+`xs` :: Array of Booleans  
+`return` :: Boolean
+
+##### Description
+
+Returns `true` if there is at least one boolean in `xs` which is `true`. Otherwise returns `false`.
+
+
 ## some(p, xs)
 
 ##### Types
