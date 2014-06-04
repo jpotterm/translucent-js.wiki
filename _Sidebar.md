@@ -15,5 +15,5 @@
 
 
 **General**
-* [Use Cases]
-* [Contributing]
+* [[Use Cases]]
+* [[Contributing]]
