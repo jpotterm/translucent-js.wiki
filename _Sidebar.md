@@ -1,6 +1,5 @@
-**API**
+**[API](Documentation)**
 
-* [Summary](Documentation)
 * [Array](API Array)
 * [Function](API Function)
 * [Object](API Object)
