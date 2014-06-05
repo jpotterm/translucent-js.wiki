@@ -84,18 +84,6 @@ Calls `f` with `args` as its arguments and returns whatever `f` returns.
 Composes `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
 
 
-## pipeline(...fs)
-
-##### Types
-
-`...fs` :: Functions  
-`return` :: Function
-
-##### Description
-
-Like `tlc.compose` but in the opposite order. `tlc.pipeline(f1, f2, f3)(x)` is equivalent to `f3(f2(f1(x)))`.
-
-
 ## memoize(f)
 
 ##### Types
