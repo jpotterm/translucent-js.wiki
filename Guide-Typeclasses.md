@@ -38,7 +38,6 @@ Translucent defines the following typeclasses (shown with the functions that mus
 * Monad
     * unit(type, value)
     * bind(monad)
-    * liftM(f, ...monads)
 * Monoid
     * mempty(type)
     * mappend(x, y)
