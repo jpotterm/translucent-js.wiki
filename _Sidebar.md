@@ -1,4 +1,4 @@
-**[API](Documentation)**
+**[[API]]**
 
 * [Array](API Array)
 * [Function](API Function)
