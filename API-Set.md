@@ -4,8 +4,8 @@
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Array
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -18,9 +18,9 @@ Removes duplicate elements from `xs`.
 
 ##### Types
 
-`eq` :: Function  
-`xs` :: Array  
-`return` :: Array
+`eq` : Function  
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -33,9 +33,9 @@ Like `tlc.unique` but lets you specify a custom equality function `eq`.
 
 ##### Types
 
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
@@ -48,10 +48,10 @@ Returns an array combining elements of `xs` and `ys` but removing duplicates.
 
 ##### Types
 
-`eq` :: Function  
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`eq` : Function  
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
@@ -64,9 +64,9 @@ Like `tlc.union` but lets you specify a custom equality function `eq`.
 
 ##### Types
 
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
@@ -79,10 +79,10 @@ Returns and array with the elements that are in both `xs` and `ys`.
 
 ##### Types
 
-`eq` :: Function  
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`eq` : Function  
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
