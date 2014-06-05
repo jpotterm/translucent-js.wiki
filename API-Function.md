@@ -81,7 +81,7 @@ Calls `f` with `args` as its arguments and returns whatever `f` returns.
 
 ##### Description
 
-Compose `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
+Composes `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
 
 
 ## pipeline(...fs)
