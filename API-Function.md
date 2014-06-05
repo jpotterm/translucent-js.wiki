@@ -76,6 +76,8 @@ Calls `f` with `args` as its arguments and returns whatever `f` returns.
 
 ## compose(...fs)
 
+`compose : (y -> z) -> ... -> (a -> b) -> a -> z`
+
 ##### Types
 
 `...fs` : Functions  
@@ -87,6 +89,8 @@ Composes `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
 
 
 ## memoize(f)
+
+`memoize : (a -> ... -> z) -> (a -> ... -> z)`
 
 ##### Types
 
@@ -101,6 +105,8 @@ Argument equality is determined by the hashing function which is `JSON.stringify
 
 
 ## memoizeBy(hasher, f)
+
+`memoizeBy : (a -> String) -> (b -> ... -> z) -> (b -> ... -> z)`
 
 ##### Types
 
