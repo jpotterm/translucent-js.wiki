@@ -49,10 +49,12 @@ plus1(2); // 3
 
 ## flip(f)
 
+`flip : (a -> b -> c) -> b -> a -> c`
+
 ##### Types
 
-`f` :: binary Function  
-`return` :: binary Function
+`f` :: Function  
+`return` :: Function
 
 ##### Description
 
