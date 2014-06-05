@@ -36,7 +36,7 @@ Note: this function is not referentially transparent. Its output can be changed 
 
 `type` : Type  
 `functionName` : String  
-`return` : Maybe Function
+`return` : Maybe
 
 ##### Description
 
