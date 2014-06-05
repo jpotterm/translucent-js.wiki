@@ -31,6 +31,8 @@ tlc.map(tlc.op["+"](1), doesNotExist); // Nothing
 
 ## catMaybes(xs)
 
+`catMaybes : [Maybe a] -> [a]`
+
 ##### Types
 
 `xs` :: Array of Maybes  
@@ -42,6 +44,8 @@ Removes all `Nothing`s from `xs` and unwraps all `Just`s. So `[Nothing, Just 1, 
 
 
 ## mapMaybe(f, xs)
+
+`mapMaybe : (a -> Maybe b) -> [a] -> [b]`
 
 ##### Types
 
