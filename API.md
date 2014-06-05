@@ -52,7 +52,6 @@
 * [flip(f)](API Function#flipf)
 * [apply(f, args)](API Function#applyf-args)
 * [compose(...fs)](API Function#composefs)
-* [pipeline(...fs)](API Function#pipelinefs)
 * [memoize(f)](API Function#memoizef)
 * [memoizeBy(hasher, f)](API Function#memoizebyhasher-f)
 
