@@ -1,9 +1,11 @@
 ## partial(f, ...args)
 
+`partial : Function -> ...a -> Function`
+
 ##### Types
 
-`f` : Array  
-`...args` : Any  
+`f` : Function  
+`...args` : Anys  
 `return` : Function
 
 ##### Description
@@ -23,6 +25,8 @@ plus1(2); // 3
 
 
 ## curry(f, [arity])
+
+`curry : Function -> Int -> Function`
 
 ##### Types
 
@@ -63,6 +67,8 @@ Reverses the order of `f`'s arguments.
 
 ## apply(f, args)
 
+`apply : (a -> ... -> z) -> (a, ..., y) -> z`
+
 ##### Types
 
 `f` : Function  
@@ -90,7 +96,7 @@ Composes `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
 
 ## memoize(f)
 
-`memoize : (a -> ... -> z) -> (a -> ... -> z)`
+`memoize : Function -> Function`
 
 ##### Types
 
@@ -106,7 +112,7 @@ Argument equality is determined by the hashing function which is `JSON.stringify
 
 ## memoizeBy(hasher, f)
 
-`memoizeBy : (a -> String) -> (b -> ... -> z) -> (b -> ... -> z)`
+`memoizeBy : (a -> String) -> Function -> Function`
 
 ##### Types
 
