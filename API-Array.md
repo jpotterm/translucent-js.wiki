@@ -2,8 +2,8 @@
 
 ##### Types
 
-`xs` :: Array-like  
-`return` :: Array
+`xs` : Array-like  
+`return` : Array
 
 ##### Description
 
@@ -16,8 +16,8 @@ Convert an array-like object to a native JavaScript array.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Array
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -30,9 +30,9 @@ Make a copy of `xs`.
 
 ##### Types
 
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
@@ -45,8 +45,8 @@ Returns an array containing all the elements of `xs` and then all the elements o
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Array
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -59,10 +59,10 @@ Reverses `xs`.
 
 ##### Types
 
-`f` :: Function  
-`initVal` :: Any  
-`xs` :: Array  
-`return` :: Any
+`f` : Function  
+`initVal` : Any  
+`xs` : Array  
+`return` : Any
 
 ##### Description
 
@@ -75,10 +75,10 @@ Reduce `xs` from left to right using the function `f` and the starting value of 
 
 ##### Types
 
-`f` :: Function  
-`initVal` :: Any  
-`xs` :: Array  
-`return` :: Any
+`f` : Function  
+`initVal` : Any  
+`xs` : Array  
+`return` : Any
 
 ##### Description
 
@@ -91,9 +91,9 @@ Like `tlc.reduce` but goes from right to left. `tlc.reduceRight(f, z, [x1, x2, x
 
 ##### Types
 
-`p` :: Function  
-`xs` :: Array  
-`return` :: Array
+`p` : Function  
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -106,9 +106,9 @@ Return an Array of all `xs` for which `p` returns `true`.
 
 ##### Types
 
-`p` :: Function  
-`xs` :: Array  
-`return` :: Any
+`p` : Function  
+`xs` : Array  
+`return` : Any
 
 ##### Description
 
@@ -121,9 +121,9 @@ Return the first element of `xs` for which `p` returns `true`. Otherwise return 
 
 ##### Types
 
-`p` :: Function  
-`xs` :: Array  
-`return` :: Integer
+`p` : Function  
+`xs` : Array  
+`return` : Integer
 
 ##### Description
 
@@ -136,8 +136,8 @@ Return the index of the first element of `xs` for which `p` returns `true`. Othe
 
 ##### Types
 
-`xs` :: Array  
-`return` :: 2-dimensional Array
+`xs` : Array  
+`return` : 2-dimensional Array
 
 ##### Description
 
@@ -156,9 +156,9 @@ tlc.group([1, 1, 2, 3, 3, 3]); // [[1, 1], [2], [3, 3, 3]]
 
 ##### Types
 
-`eq` :: boolean Function  
-`xs` :: Array  
-`return` :: 2-dimensional Array
+`eq` : boolean Function  
+`xs` : Array  
+`return` : 2-dimensional Array
 
 ##### Description
 
@@ -171,8 +171,8 @@ Like `group` but lets you specify an equality function.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Number
+`xs` : Array  
+`return` : Number
 
 ##### Assertions
 
@@ -189,8 +189,8 @@ Returns the minimum element of `xs`.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Number
+`xs` : Array  
+`return` : Number
 
 ##### Assertions
 
@@ -207,8 +207,8 @@ Returns the minimum element of `xs`.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Number
+`xs` : Array  
+`return` : Number
 
 ##### Description
 
@@ -221,8 +221,8 @@ Returns the sum of all the elements of `xs`.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Number
+`xs` : Array  
+`return` : Number
 
 ##### Description
 
@@ -235,8 +235,8 @@ Returns the product of all the elements of `xs`.
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Int
+`xs` : Array  
+`return` : Int
 
 ##### Description
 
@@ -249,8 +249,8 @@ Returns the length of `xs`.
 
 ##### Types
 
-`xss` :: 2-dimensional Array  
-`return` :: 2-dimensional Array
+`xss` : 2-dimensional Array  
+`return` : 2-dimensional Array
 
 ##### Description
 
@@ -269,9 +269,9 @@ tlc.transpose([[1, 2, 3], [4, 5, 6]]); // [[1, 4], [2, 5], [3, 6]]
 
 ##### Types
 
-`xs` :: Array  
-`ys` :: Array  
-`return` :: 2-dimensional Array
+`xs` : Array  
+`ys` : Array  
+`return` : 2-dimensional Array
 
 ##### Description
 
@@ -290,10 +290,10 @@ tlc.zip([1, 2, 3], [4, 5, 6]); // [[1, 4], [2, 5], [3, 6]]
 
 ##### Types
 
-`f` :: Function  
-`xs` :: Array  
-`ys` :: Array  
-`return` :: Array
+`f` : Function  
+`xs` : Array  
+`ys` : Array  
+`return` : Array
 
 ##### Description
 
@@ -312,8 +312,8 @@ tlc.zipWith(tlc.op['+'], [1, 2, 3], [4, 5, 6]); // [5, 7, 9]
 
 ##### Types
 
-`xs` :: Array  
-`return` :: Array
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -326,9 +326,9 @@ Sorts `xs`.
 
 ##### Types
 
-`compare` :: comparison Function  
-`xs` :: Array  
-`return` :: Array
+`compare` : comparison Function  
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
@@ -341,8 +341,8 @@ Like `tlc.sort` except allows you to specify a custom comparison function.
 
 ##### Types
 
-`xss` :: 2-dimensional Array  
-`return` :: Array
+`xss` : 2-dimensional Array  
+`return` : Array
 
 ##### Description
 
@@ -361,8 +361,8 @@ tlc.concat([[1, 2], [3, 4]]); // [1, 2, 3, 4]
 
 ##### Types
 
-`xs` :: Array of Booleans  
-`return` :: Boolean
+`xs` : Array of Booleans  
+`return` : Boolean
 
 ##### Description
 
@@ -375,8 +375,8 @@ Returns `true` if all booleans in `xs` are `true`. Otherwise returns `false`.
 
 ##### Types
 
-`xs` :: Array of Booleans  
-`return` :: Boolean
+`xs` : Array of Booleans  
+`return` : Boolean
 
 ##### Description
 
@@ -389,9 +389,9 @@ Returns `true` if there is at least one boolean in `xs` which is `true`. Otherwi
 
 ##### Types
 
-`p` :: Function  
-`xs` :: Array  
-`return` :: Boolean
+`p` : Function  
+`xs` : Array  
+`return` : Boolean
 
 ##### Description
 
@@ -404,9 +404,9 @@ Returns `true` if there is at least one element in `xs` for which `p` returns `t
 
 ##### Types
 
-`p` :: Function  
-`xs` :: Array  
-`return` :: Boolean
+`p` : Function  
+`xs` : Array  
+`return` : Boolean
 
 ##### Description
 
@@ -419,9 +419,9 @@ Returns `true` if `p` returns `true` for every element in `xs`. Otherwise return
 
 ##### Types
 
-`item` :: Any  
-`xs` :: Array  
-`return` :: Boolean
+`item` : Any  
+`xs` : Array  
+`return` : Boolean
 
 ##### Description
 
@@ -434,10 +434,10 @@ Returns `true` if `xs` contains `item`. Otherwise returns `false`.
 
 ##### Types
 
-`start` :: Integer  
-`stop` :: Integer  
-`step` :: Integer (optional)  
-`return` :: Array
+`start` : Integer  
+`stop` : Integer  
+`step` : Integer (optional)  
+`return` : Array
 
 ##### Description
 
@@ -450,9 +450,9 @@ Returns an array of integers starting at `start` and increasing by `step` until 
 
 ##### Types
 
-`sep` :: Any  
-`xs` :: Array  
-`return` :: Array
+`sep` : Any  
+`xs` : Array  
+`return` : Array
 
 ##### Description
 
