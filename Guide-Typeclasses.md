@@ -50,7 +50,8 @@ It's easy to define your own typeclass. Just define functions for that typeclass
 
 ```javascript
 function map(f, functor) {
-    return tlc.callInstance(functor.constructor, "map", arguments);
+    var map = tlc.getInstanceFunc(functor.constructor, "map");
+    return map(f, functor);
 }
 ```
 
