@@ -2,8 +2,8 @@
 
 ##### Types
 
-`type` :: Type  
-`implementation` :: Object  
+`type` : Type  
+`implementation` : Object  
 
 ##### Description
 
@@ -18,8 +18,8 @@ Note: this function has side effects.
 
 ##### Types
 
-`type` :: Type  
-`return` :: Maybe Function
+`type` : Type  
+`return` : Maybe Function
 
 ##### Description
 
@@ -34,9 +34,9 @@ Note: this function is not referentially transparent. Its output can be changed 
 
 ##### Types
 
-`type` :: Type  
-`functionName` :: String  
-`return` :: Maybe Function
+`type` : Type  
+`functionName` : String  
+`return` : Maybe Function
 
 ##### Description
 
