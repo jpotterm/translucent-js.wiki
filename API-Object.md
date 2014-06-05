@@ -43,8 +43,6 @@ Accesses the specified property of the object. If `propertyName` is a valid prop
 
 ##### Example
 
-If you have an array of DOM elements, `xs`, and you want to get their offset widths you can do the following.
-
 ```javascript
 tlc.lookup("one", {one: 1}); // Just 1
 tlc.lookup("two", {one: 1}); // Nothing
