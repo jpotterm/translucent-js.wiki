@@ -4,34 +4,42 @@
 
 `type` :: Type  
 `implementation` :: Object  
-`return` :: Undefined
 
 ##### Description
 
 Add an instance of a type class. `implementation` is an object with whose values are functions.
 
+Note: this function has side effects.
+
 
 ## getInstance(type)
+
+`getInstance : a -> Maybe b`
 
 ##### Types
 
 `type` :: Type  
-`return` :: Function
+`return` :: Maybe Function
 
 ##### Description
 
 Return the implementation associated with `type`.
 
+Note: this function is not referentially transparent. Its output can be changed when `tlc.addInstance` is called.
 
-## callInstance(type, functionName, args)
+
+## getInstanceFunc(type, functionName)
+
+`getInstanceFunc : a -> String -> Maybe b`
 
 ##### Types
 
 `type` :: Type  
 `functionName` :: String  
-`args` :: Array  
-`return` :: Any
+`return` :: Maybe Function
 
 ##### Description
 
-Calls the function with name `functionName` from the implementation associated with `type`.
+Get the function with name `functionName` from the implementation associated with `type`.
+
+Note: this function is not referentially transparent. Its output can be changed when `tlc.addInstance` is called.
