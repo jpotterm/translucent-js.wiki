@@ -51,7 +51,7 @@ Reverses `xs`.
 
 ##### Types
 
-`f` : b -> a -> b  
+`f` : b, a -> b  
 `initVal` : b  
 `xs` : [a]  
 `return` : b
