@@ -309,7 +309,7 @@ Flattens a 2-dimensional array into a 1-dimensional array.
 ##### Example
 
 ```javascript
-tlc.flatten([[1, 2], [3, 4]]); // [1, 2, 3, 4]
+tlc.concat([[1, 2], [3, 4]]); // [1, 2, 3, 4]
 ```
 
 
