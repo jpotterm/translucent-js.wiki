@@ -1,5 +1,7 @@
 ## cloneObject(x)
 
+`cloneObject : Object -> Object`
+
 ##### Types
 
 `x` : Object  
@@ -12,6 +14,8 @@ Returns a copy of `x`.
 
 ## extend(x, y)
 
+`extend : Object -> Object -> Object`
+
 ##### Types
 
 `x` : Object  
@@ -23,7 +27,32 @@ Returns a copy of `x`.
 Returns an object that has all the keys/values of both `x` and `y`. If `x` and `y` have the same key then it will use `y`'s value.
 
 
+## lookup(propertyName, obj)
+
+`lookup : String -> Object -> Maybe a`
+
+##### Types
+
+`propertyName` : String  
+`obj` : Object  
+`return` : Maybe
+
+##### Description
+
+Accesses the specified property of the object. If `propertyName` is a valid property on obj, returns a `Just`, otherwise returns a `Nothing`.
+
+##### Example
+
+If you have an array of DOM elements, `xs`, and you want to get their offset widths you can do the following.
+
+```javascript
+tlc.map(tlc.prop("offsetWidth"), xs); // [132, 493, ...]
+```
+
+
 ## prop(propertyName, obj)
+
+`prop : String -> Object -> a`
 
 ##### Types
 
@@ -33,7 +62,7 @@ Returns an object that has all the keys/values of both `x` and `y`. If `x` and `
 
 ##### Description
 
-Accesses the specified property of the object. `tlc.prop(propertyName, obj)` is equivalent to `obj[propertyName]`.
+Accesses the specified property of the object. This is an unsafe version of `tlc.prop` so use it only when the property must exist. `tlc.prop(propertyName, obj)` is equivalent to `obj[propertyName]`.
 
 ##### Example
 
@@ -44,6 +73,8 @@ tlc.map(tlc.prop("offsetWidth"), xs); // [132, 493, ...]
 ```
 
 ## propCall(propertyName, args, obj)
+
+`propCall : String -> [a] -> Object -> b`
 
 ##### Types
 
