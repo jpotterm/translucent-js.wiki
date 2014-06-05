@@ -2,9 +2,9 @@
 
 ##### Types
 
-`f` :: Array  
-`...args` :: Any  
-`return` :: Function
+`f` : Array  
+`...args` : Any  
+`return` : Function
 
 ##### Description
 
@@ -26,9 +26,9 @@ plus1(2); // 3
 
 ##### Types
 
-`f` :: Function  
-`arity` :: Integer (optional)  
-`return` :: Function
+`f` : Function  
+`arity` : Integer (optional)  
+`return` : Function
 
 ##### Description
 
@@ -53,8 +53,8 @@ plus1(2); // 3
 
 ##### Types
 
-`f` :: Function  
-`return` :: Function
+`f` : Function  
+`return` : Function
 
 ##### Description
 
@@ -65,9 +65,9 @@ Reverses the order of `f`'s arguments.
 
 ##### Types
 
-`f` :: Function  
-`args` :: Array  
-`return` :: Any
+`f` : Function  
+`args` : Array  
+`return` : Any
 
 ##### Description
 
@@ -78,8 +78,8 @@ Calls `f` with `args` as its arguments and returns whatever `f` returns.
 
 ##### Types
 
-`...fs` :: Functions  
-`return` :: Function
+`...fs` : Functions  
+`return` : Function
 
 ##### Description
 
@@ -90,8 +90,8 @@ Composes `...fs`. `tlc.compose(f1, f2, f3)(x)` is equivalent to `f1(f2(f3(x)))`.
 
 ##### Types
 
-`f` :: Function  
-`return` :: Function
+`f` : Function  
+`return` : Function
 
 ##### Description
 
@@ -104,9 +104,9 @@ Argument equality is determined by the hashing function which is `JSON.stringify
 
 ##### Types
 
-`hasher` :: hash Function  
-`f` :: Function  
-`return` :: Function
+`hasher` : hash Function  
+`f` : Function  
+`return` : Function
 
 ##### Description
 
