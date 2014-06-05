@@ -2,8 +2,8 @@
 
 ##### Types
 
-`x` :: Object  
-`return` :: Object
+`x` : Object  
+`return` : Object
 
 ##### Description
 
@@ -14,9 +14,9 @@ Returns a copy of `x`.
 
 ##### Types
 
-`x` :: Object  
-`y` :: Object  
-`return` :: Object
+`x` : Object  
+`y` : Object  
+`return` : Object
 
 ##### Description
 
@@ -27,9 +27,9 @@ Returns an object that has all the keys/values of both `x` and `y`. If `x` and `
 
 ##### Types
 
-`propertyName` :: String  
-`obj` :: Object  
-`return` :: Any
+`propertyName` : String  
+`obj` : Object  
+`return` : Any
 
 ##### Description
 
@@ -47,10 +47,10 @@ tlc.map(tlc.prop("offsetWidth"), xs); // [132, 493, ...]
 
 ##### Types
 
-`propertyName` :: String  
-`args` :: Array  
-`obj` :: Object  
-`return` :: Any
+`propertyName` : String  
+`args` : Array  
+`obj` : Object  
+`return` : Any
 
 ##### Description
 
