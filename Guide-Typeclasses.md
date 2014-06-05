@@ -46,7 +46,7 @@ Translucent defines the following typeclasses (shown with the functions that mus
 
 ## Defining Your Own Typeclass
 
-It's easy to define your own typeclass. Just define functions for that typeclass that use `tlc.callInstance`. For example, Translucent's Functor typeclass is implemented like:
+It's easy to define your own typeclass. Just define functions for that typeclass that use `tlc.getInstanceFunc`. For example, a Functor typeclass can be implemented like:
 
 ```javascript
 function map(f, functor) {
