@@ -12,6 +12,8 @@ Convert an array-like object to a native JavaScript array.
 
 ## cloneArray(xs)
 
+`cloneArray : [a] -> [a]`
+
 ##### Types
 
 `xs` :: Array  
@@ -23,6 +25,8 @@ Make a copy of `xs`.
 
 
 ## append(xs, ys)
+
+`append : [a] -> [a] -> [a]`
 
 ##### Types
 
@@ -37,6 +41,8 @@ Returns an array containing all the elements of `xs` and then all the elements o
 
 ## reverse(xs)
 
+`reverse : [a] -> [a]`
+
 ##### Types
 
 `xs` :: Array  
@@ -48,6 +54,8 @@ Reverses `xs`.
 
 
 ## reduce(f, initVal, xs)
+
+`reduce : (b -> a -> b) -> b -> [a] -> b`
 
 ##### Types
 
@@ -63,6 +71,8 @@ Reduce `xs` from left to right using the binary function `f` and the starting va
 
 ## reduceRight(f, initVal, xs)
 
+`reduceRight : (a -> b -> b) -> b -> [a] -> b`
+
 ##### Types
 
 `f` :: binary Function  
@@ -77,9 +87,11 @@ Like `tlc.reduce` but goes from right to left. `tlc.reduceRight(f, z, [x1, x2, x
 
 ## filter(p, xs)
 
+`filter : (a -> Boolean) -> [a] -> [a]`
+
 ##### Types
 
-`p` :: boolean Function  
+`p` :: Function  
 `xs` :: Array  
 `return` :: Array
 
@@ -90,9 +102,11 @@ Return an Array of all `xs` for which `p` returns `true`.
 
 ## find(p, xs)
 
+`find : (a -> Boolean) -> [a] -> Maybe a`
+
 ##### Types
 
-`p` :: boolean Function  
+`p` :: Function  
 `xs` :: Array  
 `return` :: Any
 
@@ -103,9 +117,11 @@ Return the first element of `xs` for which `p` returns `true`. Otherwise return 
 
 ## findIndex(p, xs)
 
+`findIndex : (a -> Boolean) -> [a] -> Maybe Int`
+
 ##### Types
 
-`p` :: boolean Function  
+`p` :: Function  
 `xs` :: Array  
 `return` :: Integer
 
@@ -115,6 +131,8 @@ Return the index of the first element of `xs` for which `p` returns `true`. Othe
 
 
 ## group(xs)
+
+`group : [a] -> [[a]]`
 
 ##### Types
 
@@ -134,6 +152,8 @@ tlc.group([1, 1, 2, 3, 3, 3]); // [[1, 1], [2], [3, 3, 3]]
 
 ## groupBy(eq, xs)
 
+`groupBy : (a -> a -> Boolean) -> [a] -> [[a]]`
+
 ##### Types
 
 `eq` :: boolean Function  
@@ -146,6 +166,8 @@ Like `group` but lets you specify an equality function.
 
 
 ## minimum(xs)
+
+`minimum : [a] -> a`
 
 ##### Types
 
@@ -163,6 +185,8 @@ Returns the minimum element of `xs`.
 
 ## maximum(xs)
 
+`maximum : [a] -> a`
+
 ##### Types
 
 `xs` :: Array  
@@ -179,6 +203,8 @@ Returns the minimum element of `xs`.
 
 ## sum(xs)
 
+`sum : [Number] -> Number`
+
 ##### Types
 
 `xs` :: Array  
@@ -190,6 +216,8 @@ Returns the sum of all the elements of `xs`.
 
 
 ## product(xs)
+
+`product : [Number] -> Number`
 
 ##### Types
 
@@ -203,10 +231,12 @@ Returns the product of all the elements of `xs`.
 
 ## length(xs)
 
+`length : [a] -> Int`
+
 ##### Types
 
 `xs` :: Array  
-`return` :: Integer
+`return` :: Int
 
 ##### Description
 
@@ -214,6 +244,8 @@ Returns the length of `xs`.
 
 
 ## transpose(xss)
+
+`transpose : [[a]] -> [[a]]`
 
 ##### Types
 
@@ -233,6 +265,8 @@ tlc.transpose([[1, 2, 3], [4, 5, 6]]); // [[1, 4], [2, 5], [3, 6]]
 
 ## zip(xs, ys)
 
+`zip : [a] -> [b] -> [(a, b)]`
+
 ##### Types
 
 `xs` :: Array  
@@ -251,6 +285,8 @@ tlc.zip([1, 2, 3], [4, 5, 6]); // [[1, 4], [2, 5], [3, 6]]
 
 
 ## zipWith(f, xs, ys)
+
+`zipWith : (a -> b -> c) -> [a] -> [b] -> [c]`
 
 ##### Types
 
