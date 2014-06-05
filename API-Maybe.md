@@ -2,9 +2,9 @@
 
 ##### Types
 
-`hasValue` :: Boolean  
-`value` :: Any (only required if hasValue)  
-`return` :: Maybe
+`hasValue` : Boolean  
+`value` : Any (only required if hasValue)  
+`return` : Maybe
 
 ##### Typeclass Instances
 
@@ -35,8 +35,8 @@ tlc.map(tlc.op["+"](1), doesNotExist); // Nothing
 
 ##### Types
 
-`xs` :: Array of Maybes  
-`return` :: Array
+`xs` : Array of Maybes  
+`return` : Array
 
 ##### Description
 
@@ -49,9 +49,9 @@ Removes all `Nothing`s from `xs` and unwraps all `Just`s. So `[Nothing, Just 1, 
 
 ##### Types
 
-`f` :: Function returning a Maybe  
-`xs` :: Array of Maybes  
-`return` :: Array
+`f` : Function returning a Maybe  
+`xs` : Array of Maybes  
+`return` : Array
 
 ##### Description
 
