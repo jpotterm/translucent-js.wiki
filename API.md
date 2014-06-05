@@ -1,10 +1,3 @@
-#### Object
-
-* [cloneObject(x)](API Object#cloneobjectx)
-* [extend(x, y)](API Object#extendx-y)
-* [prop(propertyName, obj)](API Object#proppropertyname-obj)
-* [propCall(propertyName, args, obj)](API Object#propcallpropertyname-args-obj)
-
 #### Array
 
 * [toArray(xs)](API Array#toarrayxs)
@@ -37,14 +30,6 @@
 * [range(start, stop, [step])](API Array#rangestart-stop-step)
 * [intersperse(sep, xs)](API Array#interspersesep-xs)
 
-#### Set
-
-* [unique(xs)](API Set#uniquexs)
-* [uniqueBy(eq, xs)](API Set#uniquebyeq-xs)
-* [union(xs, ys)](API Set#unionxs-ys)
-* [unionBy(eq, xs, ys)](API Set#unionbyeq-xs-ys)
-* [intersect(xs, ys)](API Set#intersectxs-ys)
-* [intersectBy(eq, xs, ys)](API Set#intersectbyeq-xs-ys)
 
 #### Function
 
@@ -55,6 +40,32 @@
 * [compose(...fs)](API Function#composefs)
 * [memoize(f)](API Function#memoizef)
 * [memoizeBy(hasher, f)](API Function#memoizebyhasher-f)
+
+
+#### Maybe
+
+* [Maybe(hasValue, [value])](API Maybe#maybehasvalue-value)
+* [catMaybes(xs)](API Maybe#catmaybesxs)
+* [mapMaybe(f, xs)](API Maybe#mapmaybef-xs)
+
+
+#### Object
+
+* [cloneObject(x)](API Object#cloneobjectx)
+* [extend(x, y)](API Object#extendx-y)
+* [prop(propertyName, obj)](API Object#proppropertyname-obj)
+* [propCall(propertyName, args, obj)](API Object#propcallpropertyname-args-obj)
+
+
+#### Set
+
+* [unique(xs)](API Set#uniquexs)
+* [uniqueBy(eq, xs)](API Set#uniquebyeq-xs)
+* [union(xs, ys)](API Set#unionxs-ys)
+* [unionBy(eq, xs, ys)](API Set#unionbyeq-xs-ys)
+* [intersect(xs, ys)](API Set#intersectxs-ys)
+* [intersectBy(eq, xs, ys)](API Set#intersectbyeq-xs-ys)
+
 
 #### Typeclass
 
