@@ -39,7 +39,7 @@ Returns an object that has all the keys/values of both `x` and `y`. If `x` and `
 
 ##### Description
 
-Accesses the specified property of the object. If `propertyName` is a valid property on obj, returns a `Just`, otherwise returns a `Nothing`.
+Accesses the specified property of the object. If `propertyName` is a valid property on obj this returns a `Just`; otherwise it returns a `Nothing`.
 
 ##### Example
 
