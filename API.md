@@ -1,5 +1,3 @@
-## API
-
 #### Object
 
 * [extend(x, y)](API Object#extendx-y)
@@ -63,9 +61,3 @@
 * [addInstance(type, implementation)](API Typeclass#addinstancetype-implementation)
 * [getInstance(type)](API Typeclass#getinstancetype)
 * [callInstance(type, functionName, args)](API Typeclass#callinstancetype-functionname-args)
-
-
-## Guides
-
-* [Operators](Guide Operators)
-* [Typeclasses](Guide Typeclasses)
