@@ -65,7 +65,7 @@ Reverses the order of `f`'s arguments.
 
 `f` :: Function  
 `args` :: Array  
-`return` :: Object
+`return` :: Any
 
 ##### Description
 
