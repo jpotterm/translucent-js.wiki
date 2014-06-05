@@ -53,6 +53,7 @@
 
 * [cloneObject(x)](API Object#cloneobjectx)
 * [extend(x, y)](API Object#extendx-y)
+* [lookup(propertyName, obj)](API Object#lookuppropertyname-obj)
 * [prop(propertyName, obj)](API Object#proppropertyname-obj)
 * [propCall(propertyName, args, obj)](API Object#propcallpropertyname-args-obj)
 
