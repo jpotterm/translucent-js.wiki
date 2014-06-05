@@ -51,10 +51,10 @@ Reverses `xs`.
 
 ##### Types
 
-`f` : b, a -> b  
-`initVal` : b  
-`xs` : [a]  
-`return` : b
+`f` :: binary Function  
+`initVal` :: Any  
+`xs` :: Array  
+`return` :: Any
 
 ##### Description
 
