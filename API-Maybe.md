@@ -27,3 +27,28 @@ var doesNotExist = new tlc.Maybe(false);
 tlc.map(tlc.op["+"](1), exists); // Just 2
 tlc.map(tlc.op["+"](1), doesNotExist); // Nothing
 ```
+
+
+## catMaybes(xs)
+
+##### Types
+
+`xs` :: Array of Maybes  
+`return` :: Array
+
+##### Description
+
+Removes all `Nothing`s from `xs` and unwraps all `Just`s. So `[Nothing, Just 1, Just 2]` will become `[1, 2]`.
+
+
+## mapMaybe(f, xs)
+
+##### Types
+
+`f` :: Function returning a Maybe  
+`xs` :: Array of Maybes  
+`return` :: Array
+
+##### Description
+
+Maps `f` over `xs` and then `catMaybes`.
