@@ -19,7 +19,7 @@ Note: this function has side effects.
 ##### Types
 
 `type` : Type  
-`return` : Maybe Function
+`return` : Maybe
 
 ##### Description
 
