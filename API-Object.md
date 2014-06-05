@@ -1,3 +1,15 @@
+## cloneObject(x)
+
+##### Types
+
+`x` :: Object  
+`return` :: Object
+
+##### Description
+
+Returns a copy of `x`.
+
+
 ## extend(x, y)
 
 ##### Types
