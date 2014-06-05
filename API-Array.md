@@ -308,6 +308,8 @@ tlc.zipWith(tlc.op['+'], [1, 2, 3], [4, 5, 6]); // [5, 7, 9]
 
 ## sort(xs)
 
+`sort : [a] -> [a]`
+
 ##### Types
 
 `xs` :: Array  
@@ -319,6 +321,8 @@ Sorts `xs`.
 
 
 ## sortBy(compare, xs)
+
+`sortBy : (a -> a -> Int) -> [a] -> [a]`
 
 ##### Types
 
@@ -332,6 +336,8 @@ Like `tlc.sort` except allows you to specify a custom comparison function.
 
 
 ## concat(xss)
+
+`concat : [[a]] -> [a]`
 
 ##### Types
 
@@ -351,6 +357,8 @@ tlc.concat([[1, 2], [3, 4]]); // [1, 2, 3, 4]
 
 ## and(xs)
 
+`and : [Boolean] -> Boolean`
+
 ##### Types
 
 `xs` :: Array of Booleans  
@@ -362,6 +370,8 @@ Returns `true` if all booleans in `xs` are `true`. Otherwise returns `false`.
 
 
 ## or(xs)
+
+`or : [Boolean] -> Boolean`
 
 ##### Types
 
@@ -375,9 +385,11 @@ Returns `true` if there is at least one boolean in `xs` which is `true`. Otherwi
 
 ## some(p, xs)
 
+`some : (a -> Boolean) -> [a] -> Boolean`
+
 ##### Types
 
-`p` :: boolean Function  
+`p` :: Function  
 `xs` :: Array  
 `return` :: Boolean
 
@@ -388,9 +400,11 @@ Returns `true` if there is at least one element in `xs` for which `p` returns `t
 
 ## every(p, xs)
 
+`every : (a -> Boolean) -> [a] -> Boolean`
+
 ##### Types
 
-`p` :: boolean Function  
+`p` :: Function  
 `xs` :: Array  
 `return` :: Boolean
 
@@ -400,6 +414,8 @@ Returns `true` if `p` returns `true` for every element in `xs`. Otherwise return
 
 
 ## contains(item, xs)
+
+`contains : a -> [a] -> Boolean`
 
 ##### Types
 
@@ -412,8 +428,9 @@ Returns `true` if `p` returns `true` for every element in `xs`. Otherwise return
 Returns `true` if `xs` contains `item`. Otherwise returns `false`.
 
 
-
 ## range(start, stop, [step])
+
+`range : Int -> Int -> Int -> [Int]`
 
 ##### Types
 
@@ -428,6 +445,8 @@ Returns an array of integers starting at `start` and increasing by `step` until 
 
 
 ## intersperse(sep, xs)
+
+`intersperse : a -> [a] -> [a]`
 
 ##### Types
 
