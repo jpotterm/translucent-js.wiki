@@ -18,10 +18,10 @@ Reduce `xs` from left to right using the binary function `f` and the starting va
 
 ##### Types
 
-`f : b, a -> b` Function  
-`initVal : b` Any  
-`xs : [a]` Array  
-`return : b` Any
+`f` : `b, a -> b` Function  
+`initVal` : `b` Any  
+`xs` : `[a]` Array  
+`return` : `b` Any
 
 ##### Description
 
