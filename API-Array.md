@@ -22,7 +22,7 @@ Convert an array-like object to a native JavaScript array.
 Make a copy of `xs`.
 
 
-## concat(xs, ys)
+## append(xs, ys)
 
 ##### Types
 
@@ -295,7 +295,7 @@ Sorts `xs`.
 Like `tlc.sort` except allows you to specify a custom comparison function.
 
 
-## flatten(xss)
+## concat(xss)
 
 ##### Types
 
