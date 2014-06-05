@@ -6,7 +6,7 @@ A good example of making a type an instance of a typeclass is the Maybe type bui
 function Maybe(isNull, value) {
     this.isNull = isNull;
     this.value = value;
-};
+}
 ```
 
 Then if you wanted to make `Maybe` an instance of the Functor typeclass, you would define a map function for it:
