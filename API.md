@@ -9,7 +9,7 @@
 
 * [toArray(xs)](API Array#toarrayxs)
 * [cloneArray(xs)](API Array#clonearrayxs)
-* [concat(xs, ys)](API Array#concatxs-ys)
+* [append(xs, ys)](API Array#appendxs-ys)
 * [reverse(xs)](API Array#reversexs)
 * [reduce(f, initVal, xs)](API Array#reducef-initval-xs)
 * [reduceRight(f, initVal, xs)](API Array#reducerightf-initval-xs)
@@ -28,7 +28,7 @@
 * [zipWith(f, xs, ys)](API Array#zipwithf-xs-ys)
 * [sort(xs)](API Array#sortxs)
 * [sortBy(compare, xs)](API Array#sortbycompare-xs)
-* [flatten(xss)](API Array#flattenxss)
+* [concat(xss)](API Array#concatxss)
 * [and(xs)](API Array#andxs)
 * [or(xs)](API Array#orxs)
 * [some(p, xs)](API Array#somep-xs)
