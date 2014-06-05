@@ -1,4 +1,4 @@
-#### Array
+#### [Array](API Array)
 
 * [toArray(xs)](API Array#toarrayxs)
 * [cloneArray(xs)](API Array#clonearrayxs)
@@ -31,7 +31,7 @@
 * [intersperse(sep, xs)](API Array#interspersesep-xs)
 
 
-#### Function
+#### [Function](API Function)
 
 * [partial(f, ...args)](API Function#partialf-args)
 * [curry(f, [arity])](API Function#curryf-arity)
@@ -42,14 +42,14 @@
 * [memoizeBy(hasher, f)](API Function#memoizebyhasher-f)
 
 
-#### Maybe
+#### [Maybe](API Maybe)
 
 * [Maybe(hasValue, [value])](API Maybe#maybehasvalue-value)
 * [catMaybes(xs)](API Maybe#catmaybesxs)
 * [mapMaybe(f, xs)](API Maybe#mapmaybef-xs)
 
 
-#### Object
+#### [Object](API Object)
 
 * [cloneObject(x)](API Object#cloneobjectx)
 * [extend(x, y)](API Object#extendx-y)
@@ -57,7 +57,7 @@
 * [propCall(propertyName, args, obj)](API Object#propcallpropertyname-args-obj)
 
 
-#### Set
+#### [Set](API Set)
 
 * [unique(xs)](API Set#uniquexs)
 * [uniqueBy(eq, xs)](API Set#uniquebyeq-xs)
@@ -67,7 +67,7 @@
 * [intersectBy(eq, xs, ys)](API Set#intersectbyeq-xs-ys)
 
 
-#### Typeclass
+#### [Typeclass](API Typeclass)
 
 * [addInstance(type, implementation)](API Typeclass#addinstancetype-implementation)
 * [getInstance(type)](API Typeclass#getinstancetype)
