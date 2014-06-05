@@ -1,5 +1,6 @@
 #### Object
 
+* [cloneObject(x)](API Object#cloneobjectx)
 * [extend(x, y)](API Object#extendx-y)
 * [prop(propertyName, obj)](API Object#proppropertyname-obj)
 * [propCall(propertyName, args, obj)](API Object#propcallpropertyname-args-obj)
