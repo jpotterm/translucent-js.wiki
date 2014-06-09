@@ -44,6 +44,16 @@ Translucent defines the following typeclasses (shown with the functions that mus
     * mconcat(xs)
 
 
+## Typeclass Hierarchy
+
+* Functor
+    * Applicative
+        * Monad
+* Contravariant
+* Monoid
+
+This means that if you instantiate Monad, your type will automatically be part of the Applicative and Functor typeclasses.
+
 ## Defining Your Own Typeclass
 
 It's easy to define your own typeclass. Just define functions for that typeclass that use `tlc.getInstanceFunc`. For example, a Functor typeclass can be implemented like:
