@@ -29,8 +29,8 @@ tlc.addInstance(Maybe, {map: maybeMap});
 Translucent defines the following typeclasses (shown with the functions that must be defined in order to implement them):
 
 * Applicative
-    * pure(type, value)
-    * ap(maybeF, maybeX)
+    * unit(type, value)
+    * ap(applicativeF, applicativeX)
 * Contravariant
     * contramap(f, contravariant)
 * Functor
