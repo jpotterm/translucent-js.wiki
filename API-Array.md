@@ -97,7 +97,7 @@ Like `tlc.reduce` but goes from right to left. `tlc.reduceRight(f, z, [x1, x2, x
 
 ##### Description
 
-Return an Array of all `xs` for which `p` returns `true`.
+Returns an Array of all `xs` for which `p` returns `true`.
 
 
 ## find(p, xs)
@@ -112,7 +112,7 @@ Return an Array of all `xs` for which `p` returns `true`.
 
 ##### Description
 
-Return [Just](API Maybe) the first element of `xs` for which `p` returns `true`. Otherwise return [Nothing](API Maybe).
+Returns [Just](API Maybe) the first element of `xs` for which `p` returns `true`. Otherwise returns [Nothing](API Maybe).
 
 
 ## findIndex(p, xs)
@@ -127,7 +127,7 @@ Return [Just](API Maybe) the first element of `xs` for which `p` returns `true`.
 
 ##### Description
 
-Return [Just](API Maybe) the index of the first element of `xs` for which `p` returns `true`. Otherwise return [Nothing](API Maybe).
+Returns [Just](API Maybe) the index of the first element of `xs` for which `p` returns `true`. Otherwise returns [Nothing](API Maybe).
 
 
 ## group(xs)
