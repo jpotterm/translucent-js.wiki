@@ -23,7 +23,7 @@ Note: this function has side effects.
 
 ##### Description
 
-Return the implementation associated with `type`.
+Returns [Just](API Maybe) the implementation associated with `type` if there is one. Otherwise returns [Nothing](API Maybe).
 
 Note: this function is not referentially transparent. Its output can be changed when `tlc.addInstance` is called.
 
@@ -40,6 +40,6 @@ Note: this function is not referentially transparent. Its output can be changed 
 
 ##### Description
 
-Get the function with name `functionName` from the implementation associated with `type`.
+Returns [Just](API Maybe) the function with name `functionName` from the implementation associated with `type`. If there is no implementation then it returns [Nothing](API Maybe).
 
 Note: this function is not referentially transparent. Its output can be changed when `tlc.addInstance` is called.
