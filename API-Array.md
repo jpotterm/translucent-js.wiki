@@ -108,11 +108,11 @@ Return an Array of all `xs` for which `p` returns `true`.
 
 `p` : Function  
 `xs` : Array  
-`return` : Any
+`return` : Maybe Any
 
 ##### Description
 
-Return the first element of `xs` for which `p` returns `true`. Otherwise return `undefined`.
+Return [Just](API Maybe) the first element of `xs` for which `p` returns `true`. Otherwise return [Nothing](API Maybe).
 
 
 ## findIndex(p, xs)
@@ -123,11 +123,11 @@ Return the first element of `xs` for which `p` returns `true`. Otherwise return 
 
 `p` : Function  
 `xs` : Array  
-`return` : Integer
+`return` : Maybe Int
 
 ##### Description
 
-Return the index of the first element of `xs` for which `p` returns `true`. Otherwise return `undefined`.
+Return [Just](API Maybe) the index of the first element of `xs` for which `p` returns `true`. Otherwise return [Nothing](API Maybe).
 
 
 ## group(xs)
