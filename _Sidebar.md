@@ -12,6 +12,7 @@
 
 * [Operators](Guide Operators)
 * [Typeclasses](Guide Typeclasses)
+* [Replacing OOP](Guide Replacing Object Oriented Programming)
 
 
 **General**
