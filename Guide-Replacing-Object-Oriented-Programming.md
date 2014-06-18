@@ -107,9 +107,3 @@ function shapeArea(shape) {
     return tlc.polymorphicCall(shape, "area", [shape]);
 }
 ```
-
-Or even this:
-
-```javascript
-var shapeArea = tlc.polymorphicFunc(shape, "area");
-```
