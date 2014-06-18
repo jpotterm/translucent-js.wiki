@@ -99,3 +99,17 @@ function shapeArea(shape) {
     return area(shape);
 }
 ```
+
+In future versions of Translucent you'll hopefully be able to write this instead:
+
+```javascript
+function shapeArea(shape) {
+    return tlc.polymorphicCall(shape, "area", [shape]);
+}
+```
+
+Or even this:
+
+```javascript
+var shapeArea = tlc.polymorphicFunc(shape, "area");
+```
