@@ -61,7 +61,7 @@ tlc.lookup("two", {one: 1}); // Nothing
 
 ##### Description
 
-Accesses the specified property of the object. This is an unsafe version of `tlc.prop` so use it only when the property must exist. `tlc.prop(propertyName, obj)` is equivalent to `obj[propertyName]`.
+Accesses the specified property of the object. This is an unsafe version of `tlc.lookup` so use it only when the property must exist. `tlc.prop(propertyName, obj)` is equivalent to `obj[propertyName]`.
 
 ##### Example
 
