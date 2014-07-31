@@ -29,6 +29,65 @@ tlc.map(tlc.op["+"](1), doesNotExist); // Nothing
 ```
 
 
+## isJust(maybe)
+
+`isJust : Maybe a -> Boolean`
+
+##### Types
+
+`maybe` : Maybe  
+`return` : Boolean
+
+##### Description
+
+Return true if `maybe` is a `Just`. Otherwise, return false.
+
+
+## isNothing(maybe)
+
+`isNothing : Maybe a -> Boolean`
+
+##### Types
+
+`maybe` : Maybe  
+`return` : Boolean
+
+##### Description
+
+Return true if `maybe` is a `Nothing`. Otherwise, return false.
+
+
+## maybe(defaultValue, f, maybe)
+
+`maybe : a -> (a -> b) -> Maybe a -> b`
+
+##### Types
+
+`defaultValue` : Any  
+`f`: Function  
+`maybe`: Maybe  
+`return` : Any
+
+##### Description
+
+If `maybe` is a `Just`, return the application of `f` to its value. Otherwise, return `defaultValue`.
+
+
+## fromMaybe(defaultValue, maybe)
+
+`fromMaybe : a -> Maybe a -> a`
+
+##### Types
+
+`defaultValue` : Any  
+`maybe`: Maybe  
+`return` : Any
+
+##### Description
+
+If `maybe` is a `Just`, return its value. Otherwise, return `defaultValue`.
+
+
 ## catMaybes(xs)
 
 `catMaybes : [Maybe a] -> [a]`
