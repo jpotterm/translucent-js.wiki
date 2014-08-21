@@ -77,7 +77,7 @@ var odd = tlc.compose(tlc.not, even);
 
 ## Typeclasses
 
-Typeclasses let you use Translucent's features on your own data structures. To map over a tree you could do:
+Typeclasses let you use Translucent's features on your own data structures. For example, you might create a `Tree` data structure like this:
 
 ```javascript
 function Tree(value, left, right) {
@@ -85,17 +85,28 @@ function Tree(value, left, right) {
     this.left = left;
     this.right = right;
 }
+```
 
+If you wanted to be able to map a function over all the nodes of your tree you could write a `treeMap` function to do that:
+
+```javascript
 function treeMap(f, tree) {
     var left = (tree.left === undefined) ? undefined : treeMap(tree.left);
     var right = (tree.right === undefined) ? undefined : treeMap(tree.right);
 
     return new Tree(f(tree.value), left, right);
 }
+```
 
-// Tell translucent how to map a Tree
+But what if you wanted to be able to use `tlc.map` to map over your tree? For example, what if another Translucent library function needed to be able to map over your data structure. It wouldn't know to use `treeMap`; it would just try to `tlc.map` your tree and it would fail. This is what typeclasses are for. To make your tree a member of the Functor typeclass (which means it can be mapped over), you just tell Translucent how to map over it:
+
+```javascript
 tlc.addInstance(Tree, {map: treeMap});
+```
 
+Now your Tree is a first class citizen and you can use Translucent's map function on it:
+
+```javascript
 var tree = new Tree(1, new Tree(2), new Tree(3));
 tlc.map(plus1, tree); // Tree 2 (Tree 3) (Tree 4)
 ```
