@@ -1,9 +1,17 @@
+## Operators as Functions
+
+```javascript
+var plus = tlc.op["+"];
+plus(1, 2); // 3
+```
+
+
 ## Currying
 
 Partial application (currying):
 
 ```javascript
-var plus1 = tlc.op["+"](1);
+var plus1 = plus(1);
 plus1(2); // 3
 ```
 
