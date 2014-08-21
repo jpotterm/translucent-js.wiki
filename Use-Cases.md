@@ -1,5 +1,7 @@
 ## Operators as Functions
 
+It is useful to have operators be functions so that you can use them in higher order functions like `tlc.map` and `tlc.filter`.
+
 ```javascript
 var plus = tlc.op["+"];
 plus(1, 2); // 3
