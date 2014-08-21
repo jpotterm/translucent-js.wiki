@@ -28,32 +28,6 @@ tlc.map(plus1, a); // [2, 3, 4, 5]
 ```
 
 
-## Typeclasses
-
-Typeclasses let you use Translucent's features on your own data structures. To map over a tree you could do:
-
-```javascript
-function Tree(value, left, right) {
-    this.value = value;
-    this.left = left;
-    this.right = right;
-}
-
-function treeMap(f, tree) {
-    var left = (tree.left === undefined) ? undefined : treeMap(tree.left);
-    var right = (tree.right === undefined) ? undefined : treeMap(tree.right);
-
-    return new Tree(f(tree.value), left, right);
-}
-
-// Tell translucent how to map a Tree
-tlc.addInstance(Tree, {map: treeMap});
-
-var tree = new Tree(1, new Tree(2), new Tree(3));
-tlc.map(plus1, tree); // Tree 2 (Tree 3) (Tree 4)
-```
-
-
 ## DOM Elements
 
 Say you have an array of DOM elements, `xs`. If you want to get their offset widths you can do the following.
@@ -98,4 +72,30 @@ Then you can use function composition to easily (and readably) create a function
 
 ```javascript
 var odd = tlc.compose(tlc.not, even);
+```
+
+
+## Typeclasses
+
+Typeclasses let you use Translucent's features on your own data structures. To map over a tree you could do:
+
+```javascript
+function Tree(value, left, right) {
+    this.value = value;
+    this.left = left;
+    this.right = right;
+}
+
+function treeMap(f, tree) {
+    var left = (tree.left === undefined) ? undefined : treeMap(tree.left);
+    var right = (tree.right === undefined) ? undefined : treeMap(tree.right);
+
+    return new Tree(f(tree.value), left, right);
+}
+
+// Tell translucent how to map a Tree
+tlc.addInstance(Tree, {map: treeMap});
+
+var tree = new Tree(1, new Tree(2), new Tree(3));
+tlc.map(plus1, tree); // Tree 2 (Tree 3) (Tree 4)
 ```
