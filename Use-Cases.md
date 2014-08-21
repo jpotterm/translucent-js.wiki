@@ -1,6 +1,6 @@
 ## Operators as Functions
 
-It is useful to have operators be functions so that you can use them in higher order functions like `tlc.map` and `tlc.filter`. Translucent keeps a `tlc.op` object that has functional versions of operators.
+It is useful to have operators be functions so that you can use them in higher order functions like `tlc.map` and `tlc.filter`. Translucent has a `tlc.op` object that has functional versions of operators.
 
 ```javascript
 var plus = tlc.op["+"];
