@@ -110,3 +110,5 @@ Now your Tree is a first class citizen and you can use Translucent's map functio
 var tree = new Tree(1, new Tree(2), new Tree(3));
 tlc.map(plus1, tree); // Tree 2 (Tree 3) (Tree 4)
 ```
+
+See the [typeclass guide](Guide Typeclasses) for more detailed information.
