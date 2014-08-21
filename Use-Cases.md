@@ -98,7 +98,7 @@ function treeMap(f, tree) {
 }
 ```
 
-But what if you wanted to be able to use `tlc.map` to map over your tree? For example, what if another Translucent library function needed to be able to map over your data structure. It wouldn't know to use `treeMap`; it would just try to `tlc.map` your tree and it would fail. This is what typeclasses are for. To make your tree a member of the Functor typeclass (which means it can be mapped over), you just tell Translucent how to map over it:
+But what if you wanted to be able to use `tlc.map` to map over your Tree? For example, what if another Translucent library function needed to be able to map over your Tree. It wouldn't know to use `treeMap`; it would just try to `tlc.map` your tree and it would fail. This is what typeclasses are for. To make your tree a member of the Functor typeclass (which means it can be mapped over), you just tell Translucent how to map over it:
 
 ```javascript
 tlc.addInstance(Tree, {map: treeMap});
