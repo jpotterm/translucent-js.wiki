@@ -4,6 +4,7 @@ Partial application (currying):
 
 ```javascript
 var plus1 = tlc.op['+'](1);
+plus1(2); // 3
 ```
 
 
