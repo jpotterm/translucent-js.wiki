@@ -75,6 +75,27 @@ var odd = tlc.compose(tlc.not, even);
 ```
 
 
+## Maybe
+
+Maybe (aka Option) is a type representing that a value may or may not exist. This is usually what `null` is used for but that's not a good solution because:
+
+  1. It's not in the function's type signature
+  1. There aren't library functions that can help you work with values that could be `null`
+
+Maybe solves both of these things. Here's an example.
+
+```javascript
+var keys = ["one", "two", "three"];
+var db = {"one": 1, "three": 3};
+var getValue = tlc.flip(tlc.lookup);
+
+var result = tlc.map(getValue(db), keys); // [Just 1, Nothing, Just 3]
+var values = tlc.catMaybes(maybeValues); // [1, 3]
+```
+
+We know that `tlc.lookup` might not return a value because it returns a Maybe object. We can also easily filter out all the `Nothing`s (`null`s) with `tlc.catMabyes`. There are more useful functions for working with `Maybe`s in the [relevant API documentation](API Maybe).
+
+
 ## Typeclasses
 
 Typeclasses let you use Translucent's features on your own data structures. For example, you might create a `Tree` data structure like this:
