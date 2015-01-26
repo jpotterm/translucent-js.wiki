@@ -1,3 +1,11 @@
+* [Maybe(hasValue, [value])](#maybehasvalue-value)
+* [isJust(maybe)](API Maybe#isjustmaybe)
+* [isNothing(maybe)](API Maybe#isnothingmaybe)
+* [maybe(defaultValue, f, maybe)](API Maybe#maybedefaultvalue-f-maybe)
+* [fromMaybe(defaultValue, maybe)](API Maybe#frommaybedefaultvalue-maybe)
+* [catMaybes(xs)](API Maybe#catmaybesxs)
+* [mapMaybe(f, xs)](API Maybe#mapmaybef-xs)
+
 ## Maybe(hasValue, [value])
 
 ##### Types
