@@ -1,10 +1,11 @@
 * [Maybe(hasValue, [value])](#maybehasvalue-value)
-* [isJust(maybe)](API Maybe#isjustmaybe)
-* [isNothing(maybe)](API Maybe#isnothingmaybe)
-* [maybe(defaultValue, f, maybe)](API Maybe#maybedefaultvalue-f-maybe)
-* [fromMaybe(defaultValue, maybe)](API Maybe#frommaybedefaultvalue-maybe)
-* [catMaybes(xs)](API Maybe#catmaybesxs)
-* [mapMaybe(f, xs)](API Maybe#mapmaybef-xs)
+* [isJust(maybe)](#isjustmaybe)
+* [isNothing(maybe)](#isnothingmaybe)
+* [maybe(defaultValue, f, maybe)](#maybedefaultvalue-f-maybe)
+* [fromMaybe(defaultValue, maybe)](#frommaybedefaultvalue-maybe)
+* [catMaybes(xs)](#catmaybesxs)
+* [mapMaybe(f, xs)](#mapmaybef-xs)
+
 
 ## Maybe(hasValue, [value])
 
