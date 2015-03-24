@@ -81,7 +81,7 @@ rectangle.area = function(rectangle) {
 var scaled_rectangle = {};
 
 scaled_rectangle.area = function(scaledRectangle) {
-    return rectangleArea(scaledRectangle) * scaledRecangle.scale;
+    return rectangle.area(scaledRectangle) * scaledRecangle.scale;
 };
 ```
 
