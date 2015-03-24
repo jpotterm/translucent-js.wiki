@@ -93,7 +93,7 @@ var result = tlc.map(getValue(db), keys); // [Just 1, Nothing, Just 3]
 var values = tlc.catMaybes(maybeValues); // [1, 3]
 ```
 
-We know that `tlc.lookup` might not return a value because it returns a Maybe object. We can also easily filter out all the `Nothing`s (`null`s) with `tlc.catMabyes`. In fact `tlc.mapMaybe` was made for exactly this use case, so we can shorten it even further by combining the last two lines:
+We know that `tlc.lookup` might not return a value because it returns a Maybe object. We can also easily filter out all the `Nothing`s (`null`s) with `tlc.catMabyes`. In fact `tlc.mapMaybe` was made for exactly this use case, so we can shorten it even further by combining the last two lines.
 
 ```javascript
 var values = tlc.mapMaybe(getValue(db), keys); // [1, 3]
