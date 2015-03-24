@@ -82,7 +82,7 @@ Maybe (aka Option) is a type representing that a value may or may not exist. Thi
   1. It's not in the function's type signature
   1. There aren't library functions that can help you work with values that could be `null`
 
-Maybe solves both of these things. Here's an example.
+Maybe solves both of these problems. Here's an example.
 
 ```javascript
 var keys = ["one", "two", "three"];
